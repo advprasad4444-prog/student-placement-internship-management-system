@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Student Placement & Internship Management System
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>
+        Student Placement & Internship Management System
+    </h1>
+
+    <p>
+        Manage placements, internships, applications and recruitment.
+    </p>
+
+</header>
+
+
+<main>
+
+
+    <!-- HOME SECTION -->
+
+    <section
+        id="homeSection"
+    >
+
+        <h2>
+            Welcome
+        </h2>
+
+        <p>
+            Select your role to continue.
+        </p>
+
+
+        <button
+            onclick="showLogin('student')"
+        >
+            Student
+        </button>
+
+
+        <button
+            onclick="showLogin('company')"
+        >
+            Company
+        </button>
+
+
+        <button
+            onclick="showLogin('admin')"
+        >
+            Placement Officer
+        </button>
+
+    </section>
+
+
+
+    <!-- LOGIN SECTION -->
+
+    <section
+        id="loginSection"
+        class="hidden"
+    >
+
+        <h2
+            id="loginTitle"
+        >
+            Login
+        </h2>
+
+
+        <form
+            onsubmit="loginUser(event)"
+            autocomplete="off"
+        >
+
+            <input
+                type="email"
+                id="loginEmail"
+                name="login-email"
+                placeholder="Email"
+                autocomplete="off"
+                required
+            >
+
+
+            <input
+                type="password"
+                id="loginPassword"
+                name="login-password"
+                placeholder="Password"
+                autocomplete="new-password"
+                required
+            >
+
+
+            <button
+                type="submit"
+            >
+                Login
+            </button>
+
+        </form>
+
+
+        <p
+            id="loginMessage"
+        ></p>
+
+
+        <button
+            class="secondary"
+            onclick="showRegister()"
+        >
+            Create Account
+        </button>
+
+
+        <button
+            class="secondary"
+            onclick="goHome()"
+        >
+            Back
+        </button>
+
+    </section>
+
+
+
+    <!-- REGISTER SECTION -->
+
+    <section
+        id="registerSection"
+        class="hidden"
+    >
+
+        <h2>
+            Create Account
+        </h2>
+
+
+        <form
+            onsubmit="registerUser(event)"
+        >
+
+            <input
+                type="email"
+                id="registerEmail"
+                placeholder="Email"
+                required
+            >
+
+
+            <input
+                type="password"
+                id="registerPassword"
+                placeholder="Password"
+                required
+            >
+
+
+            <!--
+                Role is automatically selected from
+                the Home page role.
+                The user does not need to select it.
+            -->
+
+            <input
+                type="hidden"
+                id="registerRole"
+            >
+
+
+            <button
+                type="submit"
+            >
+                Register
+            </button>
+
+        </form>
+
+
+        <p
+            id="registerMessage"
+        ></p>
+
+
+        <button
+            class="secondary"
+            onclick="showLogin(currentRole)"
+        >
+            Back to Login
+        </button>
+
+    </section>
+
+
+
+    <!-- DASHBOARD SECTION -->
+
+    <section
+        id="dashboardSection"
+        class="hidden"
+    >
+
+        <h2>
+            Dashboard
+        </h2>
+
+
+        <p
+            id="welcomeMessage"
+        ></p>
+
+
+        <div
+            id="dashboardContent"
+        ></div>
+
+
+        <button
+            onclick="logout()"
+        >
+            Logout
+        </button>
+
+    </section>
+
+
+</main>
+
+
+<script
+    src="script.js"
+></script>
+
+
+</body>
+
+</html>

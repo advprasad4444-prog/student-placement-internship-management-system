@@ -1,0 +1,322 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+header {
+    background: #1f3c88;
+    color: white;
+    text-align: center;
+    padding: 28px 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+    margin-bottom: 5px;
+    font-size: 30px;
+}
+
+header p {
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+/* =========================================================
+   MAIN
+   ========================================================= */
+
+main {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 35px 20px;
+}
+
+section {
+    background: white;
+    width: 100%;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================================================
+   HOME
+   ========================================================= */
+
+#homeSection {
+    text-align: center;
+    max-width: 850px;
+    margin: 30px auto;
+}
+
+#homeSection h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+#homeSection p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+/* =========================================================
+   LOGIN / REGISTER
+   ========================================================= */
+
+#loginSection,
+#registerSection {
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+#loginSection h2,
+#registerSection h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+form {
+    width: 100%;
+}
+
+input,
+select {
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+    margin: 12px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    background: white;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #1f3c88;
+    box-shadow: 0 0 0 2px rgba(31, 60, 136, 0.1);
+}
+
+button {
+    padding: 11px 20px;
+    margin: 7px 5px 7px 0;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    background: #1f3c88;
+    color: white;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+button:hover {
+    opacity: 0.88;
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+.secondary {
+    background: #555;
+}
+
+/* =========================================================
+   MESSAGES
+   ========================================================= */
+
+#loginMessage,
+#registerMessage {
+    min-height: 25px;
+    margin: 12px 0;
+    text-align: center;
+    font-weight: bold;
+}
+
+.error-message {
+    color: #c62828;
+    font-weight: bold;
+    padding: 10px 0;
+}
+
+/* =========================================================
+   DASHBOARD
+   ========================================================= */
+
+#dashboardSection {
+    max-width: 1100px;
+    margin: 20px auto;
+}
+
+#dashboardSection h2 {
+    margin-bottom: 5px;
+}
+
+#welcomeMessage {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+#dashboardContent {
+    width: 100%;
+}
+
+/* =========================================================
+   DASHBOARD CARDS
+   ========================================================= */
+
+.dashboard-card {
+    background: #f8faff;
+    border: 1px solid #e1e6f0;
+    padding: 22px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+.dashboard-card h3 {
+    margin-bottom: 12px;
+    color: #1f3c88;
+}
+
+.dashboard-card h4 {
+    margin-bottom: 10px;
+    color: #222;
+    font-size: 19px;
+}
+
+.dashboard-card p {
+    margin: 6px 0;
+    color: #444;
+}
+
+/* Nested cards */
+
+.dashboard-card .dashboard-card {
+    background: white;
+    margin: 12px 0;
+    padding: 18px;
+}
+
+/* =========================================================
+   MANAGEMENT FORMS
+   ========================================================= */
+
+#studentForm,
+#companyForm,
+#driveForm {
+    margin-top: 15px;
+}
+
+#studentForm form,
+#companyForm form,
+#driveForm form {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+#studentForm h4,
+#companyForm h4,
+#driveForm h4 {
+    margin-bottom: 12px;
+    color: #1f3c88;
+}
+
+/* =========================================================
+   APPLICATION STATUS
+   ========================================================= */
+
+[id^="status-"] {
+    max-width: 250px;
+    margin-top: 12px;
+}
+
+/* =========================================================
+   HIDDEN
+   ========================================================= */
+
+.hidden {
+    display: none !important;
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 22px 15px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    main {
+        padding: 20px 12px;
+    }
+
+    section {
+        padding: 25px 18px;
+    }
+
+    #dashboardSection {
+        margin: 10px auto;
+    }
+
+    .dashboard-card {
+        padding: 18px;
+    }
+
+    button {
+        width: auto;
+        margin-bottom: 8px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    header p {
+        font-size: 13px;
+    }
+
+    section {
+        padding: 20px 15px;
+        border-radius: 8px;
+    }
+
+    .dashboard-card {
+        padding: 15px;
+    }
+
+    button {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    input,
+    select {
+        font-size: 14px;
+    }
+}
